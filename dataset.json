@@ -1,0 +1,36 @@
+{
+    "antonyms": {
+        "train": [
+            {"input": "hot", "output": "cold"},
+            {"input": "fast", "output": "slow"},
+            {"input": "happy", "output": "sad"}
+        ],
+        "test": [
+            {"input": "tall", "output": "short"},
+            {"input": "light", "output": "dark"},
+            {"input": "up", "output": "down"}
+        ]
+    },
+    "sentiment": {
+        "train": [
+            {"input": "I loved this movie!", "output": "positive"},
+            {"input": "Terrible customer service.", "output": "negative"}
+        ],
+        "test": [
+            {"input": "Highly recommended!", "output": "positive"},
+            {"input": "It was just okay, nothing special.", "output": "negative"}
+        ]
+    },
+    "gsm8k": {
+        "train": [
+            {"input": "Weng earns $12 an hour for babysitting. Yesterday, she just did 50 minutes of babysitting. How much did she earn?", "output": "10"},
+            {"input": "A store has 150 racing cars and 90 regular cars. If 20 racing cars are sold, how many cars are left in total?", "output": "220"},
+            {"input": "Beth has 4 packs of crayons. Each pack has 10 crayons. She gives 5 crayons to her friend. How many does she have left?", "output": "35"}
+        ],
+        "test": [
+            {"input": "James buys 5 packs of baseball cards for $3 each and a binder for $10. How much does he spend in total?", "output": "25"},
+            {"input": "A bakery makes 200 loaves of bread. They sell 120 in the morning and 50 in the afternoon. How many loaves are left?", "output": "30"},
+            {"input": "Tom has 30 stickers. He buys 12 more, then loses 5. How many stickers does Tom have now?", "output": "37"}
+        ]
+    }
+}
